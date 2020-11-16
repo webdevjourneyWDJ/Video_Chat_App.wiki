@@ -74,4 +74,18 @@
     </p>
   </div>
 </template>
+
+<script>
+import Firebase from 'firebase'
+export default {
+  data: function() {
+    return {
+      displayName: null,
+      email: null,
+      passOne: null,
+      passTwo: null,
+      error: null
+    }
+  }
+}
 ```
