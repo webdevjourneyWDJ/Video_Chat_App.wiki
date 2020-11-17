@@ -1,3 +1,5 @@
+**### Rooms.vue Template**
+```HTML
 <template>
   <div class="container mt-4">
     <div class="row justify-content-center">
@@ -51,3 +53,4 @@
     </div>
   </div>
 </template>
+```
