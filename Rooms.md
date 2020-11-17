@@ -42,7 +42,7 @@
             <h4 class="card-title m-0 text-center">Your Rooms</h4>
           </div>
           <div class="list-group list-group-flush">
-            <div class="list-group-item d-flex" v-for="item in rooms" :key="item.id">
+            <div class="list-group-item d-flex">
               <section class="btn-group align-self-center" role="group" aria-label="Room Options">
                 name
               </section>
