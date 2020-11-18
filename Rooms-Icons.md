@@ -4,11 +4,11 @@
     trash
   </button>
 
-  <router-link class="btn btn-sm btn-outline-secondary" title="Check In":to="/">
+  <router-link class="btn btn-sm btn-outline-secondary" title="Check In" to="/">
     user
   </router-link>
 
-  <router-link class="btn btn-sm btn-outline-secondary" title="Chat" :to="/">
+  <router-link class="btn btn-sm btn-outline-secondary" title="Chat" to="/">
     video
   </router-link>
 </section>
